@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "8bJumNVRtms=",
+  "dgSpecHash": "X2RGwnuv4nk=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Nguyen\\OneDrive\\Máy tính\\CNPMCS\\BaiTap1\\Personal Task Manager\\Presentation\\Presentation.csproj",
+  "projectFilePath": "C:\\Users\\Nguyen\\OneDrive\\Máy tính\\CNPMCS\\BaiTap1\\src\\Presentation\\Presentation.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Nguyen\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.11\\microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
     "C:\\Users\\Nguyen\\.nuget\\packages\\microsoft.extensions.apidescription.server\\9.0.0\\microsoft.extensions.apidescription.server.9.0.0.nupkg.sha512",
