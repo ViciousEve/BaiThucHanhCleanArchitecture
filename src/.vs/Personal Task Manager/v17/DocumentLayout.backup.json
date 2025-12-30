@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nguyen\\OneDrive\\M\u00E1y t\u00EDnh\\CNPMCS\\BaiTap1\\Personal Task Manager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F57ED54D-EEE5-426D-B948-79175DF54CC2}|Presentation\\Presentation.csproj|c:\\users\\nguyen\\onedrive\\m\u00E1y t\u00EDnh\\cnpmcs\\baitap1\\personal task manager\\presentation\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F57ED54D-EEE5-426D-B948-79175DF54CC2}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F57ED54D-EEE5-426D-B948-79175DF54CC2}|Presentation\\Presentation.csproj|c:\\users\\nguyen\\onedrive\\m\u00E1y t\u00EDnh\\cnpmcs\\baitap1\\personal task manager\\presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F57ED54D-EEE5-426D-B948-79175DF54CC2}|Presentation\\Presentation.csproj|solutionrelative:presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B95B21E-2478-4E03-84A4-8072C2F5A13B}|Domain\\Domain.csproj|c:\\users\\nguyen\\onedrive\\m\u00E1y t\u00EDnh\\cnpmcs\\baitap1\\personal task manager\\domain\\entities\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B95B21E-2478-4E03-84A4-8072C2F5A13B}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04B2DAE1-F1DE-4075-8E81-989B28892E6F}|Infrastructure\\Infrastructure.csproj|c:\\users\\nguyen\\onedrive\\m\u00E1y t\u00EDnh\\cnpmcs\\baitap1\\personal task manager\\infrastructure\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04B2DAE1-F1DE-4075-8E81-989B28892E6F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F57ED54D-EEE5-426D-B948-79175DF54CC2}|Presentation\\Presentation.csproj|c:\\users\\nguyen\\onedrive\\m\u00E1y t\u00EDnh\\cnpmcs\\baitap1\\personal task manager\\presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F57ED54D-EEE5-426D-B948-79175DF54CC2}|Presentation\\Presentation.csproj|solutionrelative:presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09C8C4DD-BA0B-478C-B3B1-F2B0AA0FA362}|Application\\Application.csproj|c:\\users\\nguyen\\onedrive\\m\u00E1y t\u00EDnh\\cnpmcs\\baitap1\\personal task manager\\application\\usecases\\deletetask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09C8C4DD-BA0B-478C-B3B1-F2B0AA0FA362}|Application\\Application.csproj|solutionrelative:application\\usecases\\deletetask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Presentation",
+              "DocumentMoniker": "C:\\Users\\Nguyen\\OneDrive\\M\u00E1y t\u00EDnh\\CNPMCS\\BaiTap1\\Personal Task Manager\\Presentation\\Presentation.csproj",
+              "RelativeDocumentMoniker": "Presentation\\Presentation.csproj",
+              "ToolTip": "C:\\Users\\Nguyen\\OneDrive\\M\u00E1y t\u00EDnh\\CNPMCS\\BaiTap1\\Personal Task Manager\\Presentation\\Presentation.csproj",
+              "RelativeToolTip": "Presentation\\Presentation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-29T09:13:22.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Nguyen\\OneDrive\\M\u00E1y t\u00EDnh\\CNPMCS\\BaiTap1\\Personal Task Manager\\Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\Nguyen\\OneDrive\\M\u00E1y t\u00EDnh\\CNPMCS\\BaiTap1\\Personal Task Manager\\Presentation\\Program.cs",
+              "RelativeToolTip": "Presentation\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwBIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T09:01:19.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\Users\\Nguyen\\OneDrive\\M\u00E1y t\u00EDnh\\CNPMCS\\BaiTap1\\Personal Task Manager\\Presentation\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\TaskController.cs",
+              "ToolTip": "C:\\Users\\Nguyen\\OneDrive\\M\u00E1y t\u00EDnh\\CNPMCS\\BaiTap1\\Personal Task Manager\\Presentation\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\TaskController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwBYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T08:38:53.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\Nguyen\\OneDrive\\M\u00E1y t\u00EDnh\\CNPMCS\\BaiTap1\\Personal Task Manager\\Domain\\Entities\\Task.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Task.cs",
+              "ToolTip": "C:\\Users\\Nguyen\\OneDrive\\M\u00E1y t\u00EDnh\\CNPMCS\\BaiTap1\\Personal Task Manager\\Domain\\Entities\\Task.cs",
+              "RelativeToolTip": "Domain\\Entities\\Task.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvy4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T09:20:45.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nguyen\\OneDrive\\M\u00E1y t\u00EDnh\\CNPMCS\\BaiTap1\\Personal Task Manager\\Infrastructure\\Repositories\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\TaskRepository.cs",
+              "ToolTip": "C:\\Users\\Nguyen\\OneDrive\\M\u00E1y t\u00EDnh\\CNPMCS\\BaiTap1\\Personal Task Manager\\Infrastructure\\Repositories\\TaskRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\TaskRepository.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T08:21:56.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DeleteTask.cs",
+              "DocumentMoniker": "C:\\Users\\Nguyen\\OneDrive\\M\u00E1y t\u00EDnh\\CNPMCS\\BaiTap1\\Personal Task Manager\\Application\\UseCases\\DeleteTask.cs",
+              "RelativeDocumentMoniker": "Application\\UseCases\\DeleteTask.cs",
+              "ToolTip": "C:\\Users\\Nguyen\\OneDrive\\M\u00E1y t\u00EDnh\\CNPMCS\\BaiTap1\\Personal Task Manager\\Application\\UseCases\\DeleteTask.cs",
+              "RelativeToolTip": "Application\\UseCases\\DeleteTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:39:40.626Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
